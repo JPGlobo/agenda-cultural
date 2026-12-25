@@ -2,8 +2,8 @@
   "config": {
     "feedType": "EVENTS",
     "timezone": "America/Sao_Paulo",
-    "windowFrom": "2026-12-24",
-    "windowTo": "2026-12-31",
+    "windowFrom": "2026-12-25",
+    "windowTo": "2027-01-01",
     "windowDays": 7,
     "eventsTotalOnSite": 14
   },
@@ -13,8 +13,8 @@
       "id": "ed059e26-ca98-4159-e96b-08df5d398c15",
       "feedId": "spmaiscultura-agenda",
       "type": "event-base-spmaiscultura",
-      "lastPublication": "2026-12-24T15:58:45.000Z",
-      "publication": "2026-12-24T15:58:45.000Z",
+      "lastPublication": "2026-12-25T16:02:08.000Z",
+      "publication": "2026-12-25T16:02:08.000Z",
       "content": {
         "title": "Reveillon 2027: Baby do Brasil",
         "summary": "O Réveillon com Baby do Brasil é um espetáculo vibrante, emocionante e repleto de energia, criado especialmente para celebrar a chegada de um novo ano. Com sua prese",
@@ -47,8 +47,8 @@
       "parentId": null,
       "children": [],
       "isPublishing": true,
-      "created": "2026-12-24T15:58:45.000Z",
-      "modified": "2026-12-24T15:58:45.000Z",
+      "created": "2026-12-25T16:02:08.000Z",
+      "modified": "2026-12-25T16:02:08.000Z",
       "tenantId": "spmaiscultura",
       "kind": "event"
     },
@@ -56,8 +56,8 @@
       "id": "9df8b54e-5753-4e57-e96d-08df5d398c15",
       "feedId": "spmaiscultura-agenda",
       "type": "event-base-spmaiscultura",
-      "lastPublication": "2026-12-24T15:58:45.000Z",
-      "publication": "2026-12-24T15:58:45.000Z",
+      "lastPublication": "2026-12-25T16:02:08.000Z",
+      "publication": "2026-12-25T16:02:08.000Z",
       "content": {
         "title": "Réveillon 2027: Jão",
         "summary": "Jão será uma das grandes atrações do Réveillon da Paulista 2027, levando ao coração de São Paulo um show especial para celebrar a chegada do novo ano.O cantor c",
@@ -90,8 +90,8 @@
       "parentId": null,
       "children": [],
       "isPublishing": true,
-      "created": "2026-12-24T15:58:45.000Z",
-      "modified": "2026-12-24T15:58:45.000Z",
+      "created": "2026-12-25T16:02:08.000Z",
+      "modified": "2026-12-25T16:02:08.000Z",
       "tenantId": "spmaiscultura",
       "kind": "event"
     },
@@ -99,8 +99,8 @@
       "id": "c5a347d7-5540-4c4e-e96c-08df5d398c15",
       "feedId": "spmaiscultura-agenda",
       "type": "event-base-spmaiscultura",
-      "lastPublication": "2026-12-24T15:58:45.000Z",
-      "publication": "2026-12-24T15:58:45.000Z",
+      "lastPublication": "2026-12-25T16:02:08.000Z",
+      "publication": "2026-12-25T16:02:08.000Z",
       "content": {
         "title": "Réveillon 2027: Alcione",
         "summary": "A cantora Alcione, com mais de 50 anos de carreira, faz seu show com seus maiores sucessos como: “Não Deixe o Samba Morrer” (uma espécie de hino para os sa",
@@ -133,8 +133,8 @@
       "parentId": null,
       "children": [],
       "isPublishing": true,
-      "created": "2026-12-24T15:58:45.000Z",
-      "modified": "2026-12-24T15:58:45.000Z",
+      "created": "2026-12-25T16:02:08.000Z",
+      "modified": "2026-12-25T16:02:08.000Z",
       "tenantId": "spmaiscultura",
       "kind": "event"
     },
@@ -142,8 +142,8 @@
       "id": "696c78f8-9148-49de-e96e-08df5d398c15",
       "feedId": "spmaiscultura-agenda",
       "type": "event-base-spmaiscultura",
-      "lastPublication": "2026-12-24T15:58:45.000Z",
-      "publication": "2026-12-24T15:58:45.000Z",
+      "lastPublication": "2026-12-25T16:02:08.000Z",
+      "publication": "2026-12-25T16:02:08.000Z",
       "content": {
         "title": "Réveillon 2027: Márcio Art",
         "summary": "Márcio Art, reconhecido por sua trajetória no samba e no pagode e por sua atuação como vocalista do grupo Art Popular. A apresentação proporciona ao público uma expe",
@@ -176,8 +176,8 @@
       "parentId": null,
       "children": [],
       "isPublishing": true,
-      "created": "2026-12-24T15:58:45.000Z",
-      "modified": "2026-12-24T15:58:45.000Z",
+      "created": "2026-12-25T16:02:08.000Z",
+      "modified": "2026-12-25T16:02:08.000Z",
       "tenantId": "spmaiscultura",
       "kind": "event"
     },
@@ -185,8 +185,8 @@
       "id": "abd87243-6f4f-44e5-453c-08df5d39fbed",
       "feedId": "spmaiscultura-agenda",
       "type": "event-base-spmaiscultura",
-      "lastPublication": "2026-12-24T15:58:45.000Z",
-      "publication": "2026-12-24T15:58:45.000Z",
+      "lastPublication": "2026-12-25T16:02:08.000Z",
+      "publication": "2026-12-25T16:02:08.000Z",
       "content": {
         "title": "Réveillon 2027: Salgadinho",
         "summary": "Salgadinho, nome artístico de Paulo Alexandre Nogueira, é um dos grandes ícones do pagode brasileiro, com uma carreira consolidada desde os anos 1990. Aos 56 anos e",
@@ -219,8 +219,8 @@
       "parentId": null,
       "children": [],
       "isPublishing": true,
-      "created": "2026-12-24T15:58:45.000Z",
-      "modified": "2026-12-24T15:58:45.000Z",
+      "created": "2026-12-25T16:02:08.000Z",
+      "modified": "2026-12-25T16:02:08.000Z",
       "tenantId": "spmaiscultura",
       "kind": "event"
     },
@@ -228,8 +228,8 @@
       "id": "f60d49a0-6b19-4d78-453b-08df5d39fbed",
       "feedId": "spmaiscultura-agenda",
       "type": "event-base-spmaiscultura",
-      "lastPublication": "2026-12-24T15:58:45.000Z",
-      "publication": "2026-12-24T15:58:45.000Z",
+      "lastPublication": "2026-12-25T16:02:08.000Z",
+      "publication": "2026-12-25T16:02:08.000Z",
       "content": {
         "title": "Réveillon 2027: Netinho de Paula",
         "summary": "Quem nunca cantou o trecho de ...tana, tanajura? E não dançou as coreografias de Brilho de cristal? ou então não viveu uma história de amor ao som de Absoluta??",
@@ -262,8 +262,8 @@
       "parentId": null,
       "children": [],
       "isPublishing": true,
-      "created": "2026-12-24T15:58:45.000Z",
-      "modified": "2026-12-24T15:58:45.000Z",
+      "created": "2026-12-25T16:02:08.000Z",
+      "modified": "2026-12-25T16:02:08.000Z",
       "tenantId": "spmaiscultura",
       "kind": "event"
     }
