@@ -2,10 +2,10 @@
   "config": {
     "feedType": "EVENTS",
     "timezone": "America/Sao_Paulo",
-    "windowFrom": "2027-01-01",
-    "windowTo": "2027-01-08",
+    "windowFrom": "2027-01-02",
+    "windowTo": "2027-01-09",
     "windowDays": 7,
-    "eventsTotalOnSite": 9
+    "eventsTotalOnSite": 8
   },
   "id": "spmaiscultura-agenda-proximos-dias",
   "items": [],
